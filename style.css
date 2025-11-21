@@ -1,0 +1,26 @@
+img {
+    width: 100%;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+input {
+    color: black !important;
+}
+
+h2 {
+    margin-top: 100px !important;
+    font-size: 2rem;
+    color: #ff6f61;
+    text-align: center;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(90deg, #ffecd2, #fcb69f);
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: fit-content;
+}
+
+* {
+    font-size: 22px !important;
+}
